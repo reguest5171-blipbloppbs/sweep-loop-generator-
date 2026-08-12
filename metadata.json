@@ -1,0 +1,6 @@
+{
+  "name": "Audio Sweep Generator",
+  "description": "A web-based frequency sweep generator that loops up and down.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
