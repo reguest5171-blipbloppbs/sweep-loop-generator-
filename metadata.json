@@ -1,6 +1,6 @@
 {
-  "name": "Audio Sweep Generator",
-  "description": "A web-based frequency sweep generator that loops up and down.",
+  "name": "Kiwi Web Python Suite",
+  "description": "Web Python Runner dengan Local File Workspace & Audio Frequency Sweep Generator.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
